@@ -3,7 +3,6 @@ rules:
   - DOMAIN-SUFFIX,ip.sb,Proxy
 
   # 2. 直连特例与内网地址（按需替换为你的实际 IP/网段）
-  - IP-CIDR,107.175.*.*/32,DIRECT,no-resolve
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
 
